@@ -54,7 +54,7 @@ const UI_TEXT = {
       settings: 'Sozlamalar',
       partnership: 'Hamkorlik'
     },
-    welcome: 'Xush kelibsiz, O'quvchi!',
+    welcome: "Xush kelibsiz, O'quvchi!",
     heroTitle: 'Qiyin masalalarni tushuning va aqlli yeching',
     heroDesc: 'Matematika, fizika, kimyo, informatika va boshqa fanlardan bosqichma-bosqich tushuntirish, shaxsiy AI Tutor, interaktiv testlar va hamkorlik markazi.',
     startSolving: 'Masala yechishni boshlash',

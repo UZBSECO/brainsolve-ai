@@ -66,10 +66,10 @@ const UI_TEXT = {
       xp: 'Jami XP ball'
     },
     solverTitle: 'Bosqichma-bosqich Masala Yechuvchi',
-    solverPlaceholder: 'Masalan: 2x + 6 = 14 yoki kvadratcha maydonini toping...',
-    solveBtn: 'Yechish',
+    solverPlaceholder: "Masalan: 2x + 6 = 14 yoki kvadratcha maydonini toping...',
+    solveBtn: 'Yechish",
     tutorTitle: 'Shaxsiy AI Tutor',
-    tutorPlaceholder: 'Mavzu bo'yicha savol bering...',
+    tutorPlaceholder: "Mavzu bo'yicha savol bering...",
     askBtn: 'Yuborish',
     quizTitle: 'Bilimni Sinash Testi',
     checkAnswer: 'Javobni tekshirish',

@@ -56,7 +56,7 @@ const UI_TEXT = {
     },
     welcome: "Xush kelibsiz, O'quvchi!",
     heroTitle: 'Qiyin masalalarni tushuning va aqlli yeching',
-    heroDesc: 'Matematika, fizika, kimyo, informatika va boshqa fanlardan bosqichma-bosqich tushuntirish, shaxsiy AI Tutor, interaktiv testlar va hamkorlik markazi.',
+    heroDesc: "Matematika, fizika, kimyo, informatika va boshqa fanlardan bosqichma-bosqich tushuntirish, shaxsiy AI Tutor, interaktiv testlar va hamkorlik markazi.",
     startSolving: 'Masala yechishni boshlash',
     openTutor: 'AI Tutor bilan suhbat',
     stats: {
@@ -66,8 +66,8 @@ const UI_TEXT = {
       xp: 'Jami XP ball'
     },
     solverTitle: 'Bosqichma-bosqich Masala Yechuvchi',
-    solverPlaceholder: "Masalan: 2x + 6 = 14 yoki kvadratcha maydonini toping...',
-    solveBtn: 'Yechish",
+    solverPlaceholder: 'Masalan: 2x + 6 = 14 yoki kvadratcha maydonini toping...',
+    solveBtn: 'Yechish',
     tutorTitle: 'Shaxsiy AI Tutor',
     tutorPlaceholder: "Mavzu bo'yicha savol bering...",
     askBtn: 'Yuborish',
@@ -76,9 +76,9 @@ const UI_TEXT = {
     nextQuestion: 'Keyingi savol',
     historyTitle: 'Yechilgan Masalalar Tarixi',
     clearHistory: 'Tarixni tozalash',
-    noHistory: 'Hali yechilgan masalalar yo'q. Masala yechish bo'limidan boshlang.',
+    noHistory: "Hali yechilgan masalalar yo'q. Masala yechish bo'limidan boshlang.",
     partnershipTitle: 'Hamkorlik va Aloqa Markazi',
-    partnershipDesc: 'Ta'lim loyihalari, maktab/o'quv markazlari, dasturchilar va investorlar bilan hamkorlikka ochiqmiz.',
+    partnershipDesc: "Ta'lim loyihalari, maktab/o'quv markazlari, dasturchilar va investorlar bilan hamkorlikka ochiqmiz.",
     copied: 'Nusxalandi!'
   },
   ru: {
@@ -339,9 +339,9 @@ const SUBJECT_LIST = [
   { id: 'math', uz: 'Matematika', ru: 'Математика', en: 'Mathematics', descUz: 'Algebra, geometriya, tenglamalar va ehtimollar.' },
   { id: 'physics', uz: 'Fizika', ru: 'Физика', en: 'Physics', descUz: 'Mexanika, elektr, optika va qonunlar.' },
   { id: 'chemistry', uz: 'Kimyo', ru: 'Химия', en: 'Chemistry', descUz: 'Reaksiyalar, davriy jadval va stexiometriya.' },
-  { id: 'cs', uz: 'Informatika', ru: 'Информатика', en: 'Computer Science', descUz: 'Algoritmlar, ma'lumotlar tuzilmasi va dasturlash.' },
+  { id: 'cs', uz: 'Informatika', ru: 'Информатика', en: 'Computer Science', descUz: "Algoritmlar, ma'lumotlar tuzilmasi va dasturlash." },
   { id: 'biology', uz: 'Biologiya', ru: 'Биология', en: 'Biology', descUz: 'Hujayra, genetika, ekologiya va anatomiya.' },
-  { id: 'english', uz: 'Ingliz tili', ru: 'Английский язык', en: 'English', descUz: 'Grammatika, so'z boyligi va o'qib tushunish.' }
+  { id: 'english', uz: 'Ingliz tili', ru: 'Английский язык', en: 'English', descUz: "Grammatika, so'z boyligi va o'qib tushunish." }
 ];
 
 const QUIZ_QUESTIONS = [
@@ -375,14 +375,14 @@ const QUIZ_QUESTIONS = [
   },
   {
     q: {
-      uz: "Suv formulasida nechta vodorod atomi bor (H2O)?",
+      uz: 'Suv formulasida nechta vodorod atomi bor (H2O)?',
       ru: 'Сколько атомов водорода в формуле воды (H2O)?',
       en: 'How many hydrogen atoms are in a water molecule (H2O)?'
     },
     options: ['1 ta', '2 ta', '3 ta', '4 ta'],
     answer: '2 ta',
     explain: {
-      uz: "H2O molekulasida 2 ta vodorod (H) va 1 ta kislorod (O) atomi mavjud.",
+      uz: 'H2O molekulasida 2 ta vodorod (H) va 1 ta kislorod (O) atomi mavjud.',
       ru: 'Молекула H2O содержит 2 атома водорода (H) и 1 атом кислорода (O).',
       en: 'H2O consists of 2 hydrogen (H) atoms and 1 oxygen (O) atom.'
     }
@@ -488,7 +488,7 @@ export default function App() {
   const [tutorMessages, setTutorMessages] = useState([
     {
       role: 'assistant',
-      text: "Salom! Men BrainSolve AI Tutor. Qaysi mavzu yoki masalani birga tahlil qilamiz?"
+      text: 'Salom! Men BrainSolve AI Tutor. Qaysi mavzu yoki masalani birga tahlil qilamiz?'
     }
   ]);
 
@@ -685,7 +685,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* Desktop Main Navigation (Hamkorlik at the very end) */}
+        {/* Desktop Main Navigation */}
         <nav
           className={`hidden lg:block border-t ${
             darkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-100'
@@ -801,9 +801,7 @@ export default function App() {
                   >
                     <Icon className="w-6 h-6 text-blue-500 mb-3" />
                     <div className="font-bold text-lg">{item.label}</div>
-                    <div className="text-sm opacity-75 mt-1">
-                      {t.tagline}
-                    </div>
+                    <div className="text-sm opacity-75 mt-1">{t.tagline}</div>
                   </button>
                 );
               })}
@@ -1238,7 +1236,7 @@ export default function App() {
                 darkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-200'
               }`}
             >
-              <div className="font-bold text-lg">Hamkorlik so'rovi yuborish</div>
+              <div className="font-bold text-lg">"Hamkorlik so'rovi yuborish"</div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <input
                   type="text"
